@@ -1,0 +1,267 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E9E4D8;
+    color: #26351D;
+}
+
+.portfolioPagina {
+    max-width: 48rem;
+    margin: 1rem auto;
+    background-color: #F8F5EC;
+    width: 94%;
+}
+
+/* ENCABEZADO */
+
+.portfolioPagina .titulo {
+    padding: 4rem 1rem 3rem;
+}
+
+.portfolioPagina .titulo h1 {
+    max-width: 24rem;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    line-height: 1.1;
+    font-family: Georgia, serif;
+    color: #40552B;
+}
+
+.portfolioPagina .titulo p {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+/* PRESENTACIÓN PERSONAL */
+
+.portfolioPagina .presentacion {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 0 1rem 3rem;
+}
+
+.portfolioPagina .fotoPerfil {
+    flex: 0 0 180px;
+}
+
+.portfolioPagina .fotoPerfil img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.portfolioPagina .infoPersonal {
+    flex: 1;
+    min-width: 0;
+}
+
+.portfolioPagina .infoPersonal h2 {
+    font-family: Georgia, serif;
+    color: #A65D3B;
+    font-size: 1.7rem;
+    margin-bottom: 14px;
+}
+
+.portfolioPagina .infoPersonal h3 {
+    color: #40552B;
+    font-size: 1.05rem;
+    margin-top: 14px;
+    margin-bottom: 5px;
+}
+
+.portfolioPagina .infoPersonal p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.portfolioPagina .infoPersonal .carrera {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* PROYECTOS */
+
+.portfolioPagina .sectionprincipal {
+    padding: 0 1rem 5rem;
+}
+
+.portfolioPagina .sectionprincipal h2 {
+    margin-bottom: 16px;
+    font-family: Georgia, serif;
+    color: #A65D3B;
+    font-size: 1.8rem;
+}
+
+/* GALERÍA */
+
+.portfolioPagina .galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 192px);
+    grid-template-areas:
+        "pic1 pic2 pic3"
+        "pic6 pic6 pic4"
+        "pic6 pic6 pic5";
+    gap: 16px;
+}
+
+.portfolioPagina .galeria img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portfolioPagina .pic1 {
+    grid-area: pic1;
+}
+
+.portfolioPagina .pic2 {
+    grid-area: pic2;
+}
+
+.portfolioPagina .pic3 {
+    grid-area: pic3;
+}
+
+.portfolioPagina .pic4 {
+    grid-area: pic4;
+}
+
+.portfolioPagina .pic5 {
+    grid-area: pic5;
+}
+
+.portfolioPagina .pic6 {
+    grid-area: pic6;
+}
+
+/* DESCRIPCIÓN DE PROYECTOS */
+
+.portfolioPagina .descripcionProyectos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 28px;
+}
+
+.portfolioPagina .descripcionProyectos article {
+    border-top: 2px solid #B9B19F;
+    padding-top: 12px;
+}
+
+.portfolioPagina .descripcionProyectos h3 {
+    font-family: Georgia, serif;
+    color: #40552B;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.portfolioPagina .descripcionProyectos p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* PIE DE PÁGINA */
+
+.portfolioPagina .piedepagina {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    border-top: 1px solid #B9B19F;
+}
+
+.portfolioPagina .piedepagina p {
+    margin-right: auto;
+    font-weight: bold;
+    color: #A65D3B;
+}
+
+.portfolioPagina .piedepagina a {
+    color: #40552B;
+}
+
+.portfolioPagina .volverMateando {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #A9C982;
+    color: #26351D;
+    border: 1px solid #26351D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 37.5rem) {
+
+    .portfolioPagina .titulo {
+        padding: 2rem 1rem;
+    }
+
+    .portfolioPagina .titulo h1 {
+        font-size: 2rem;
+    }
+
+    .portfolioPagina .titulo p {
+        font-size: 16px;
+    }
+
+    .portfolioPagina .presentacion {
+        flex-direction: column;
+        gap: 18px;
+        padding-bottom: 2rem;
+    }
+
+    .portfolioPagina .fotoPerfil {
+        flex: none;
+        width: 100%;
+    }
+
+    .portfolioPagina .fotoPerfil img {
+        width: 100%;
+        height: 280px;
+        object-position: center 35%;
+    }
+
+    .portfolioPagina .infoPersonal h2 {
+        font-size: 1.5rem;
+    }
+
+    .portfolioPagina .sectionprincipal {
+        padding-bottom: 3rem;
+    }
+
+    .portfolioPagina .galeria {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "pic1"
+            "pic2"
+            "pic3"
+            "pic6"
+            "pic4"
+            "pic5";
+    }
+
+    .portfolioPagina .galeria img {
+        height: auto;
+    }
+
+    .portfolioPagina .descripcionProyectos {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
